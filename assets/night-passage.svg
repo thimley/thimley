@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="name description">
+  <title id="name">Thimley</title>
+  <desc id="description">月下孤帆，远山之上的星座取自诗云星图中的唐代诗人关系。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#090e28"/>
+      <stop offset=".47" stop-color="#162f60"/>
+      <stop offset=".81" stop-color="#466da3"/>
+      <stop offset="1" stop-color="#c29293"/>
+    </linearGradient>
+    <radialGradient id="dusk" cx=".76" cy="1" r=".63" gradientTransform="translate(0 -1) scale(1 2)">
+      <stop stop-color="#ffbd89"/>
+      <stop offset=".25" stop-color="#ed9391"/>
+      <stop offset=".55" stop-color="#946faf" stop-opacity=".68"/>
+      <stop offset=".85" stop-color="#355a9a" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#15244f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fff1bb" stop-opacity=".72"/>
+      <stop offset=".38" stop-color="#ffb485" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f88170" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x2="0" y2="1">
+      <stop stop-color="#ffffe4"/>
+      <stop offset="1" stop-color="#ffd491"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#efaca1"/>
+      <stop offset=".26" stop-color="#a388b5"/>
+      <stop offset=".6" stop-color="#5766a2"/>
+      <stop offset="1" stop-color="#213c70"/>
+    </linearGradient>
+    <linearGradient id="shadow">
+      <stop stop-color="#08132c"/>
+      <stop offset=".37" stop-color="#0d2245" stop-opacity=".93"/>
+      <stop offset=".71" stop-color="#1c3466" stop-opacity=".04"/>
+      <stop offset=".79" stop-color="#1c3466" stop-opacity="0"/>
+      <stop offset="1" stop-color="#102043" stop-opacity=".89"/>
+    </linearGradient>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#303763"/>
+      <stop offset="1" stop-color="#82779d"/>
+    </linearGradient>
+    <path id="spark" d="M0-10Q.9-1 7 0Q.9.9 0 10Q-.9.9-7 0Q-.9-1 0-10"/>
+    <pattern id="dust" width="337" height="151" patternUnits="userSpaceOnUse">
+      <path stroke="#e7e9ff" stroke-linecap="round" stroke-width="1.6" opacity=".58"
+        d="M13 89h.2M50 16h.1M84 62h.1M176 52h.1M128 8h.1M208 95h.2M162 132h.1M282 83h.1M241 28h.4M311 23h.1M277 119h.1M72 139h.2M116 122h.1M329 149h.2"/>
+      <path stroke="#cfdefe" stroke-linecap="round" opacity=".52"
+        d="M4 33h.2M76 29h.1M120 67h.2M135 107h.1M33 113h.1M92 145h.2M150 84h.1M175 32h.2M49 83h.2M216 55h.2M234 103h.1M255 16h.2M264 46h.1M309 101h.2M296 70h.2M196 140h.1M321 53h.2M188 24h.1M230 130h.2M151 23h.2"/>
+    </pattern>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v250H0z"/>
+  <path fill="url(#dusk)" d="M0 0h1200v250H0z"/>
+  <path fill="url(#dust)" d="M0 0h1200v207H0z"/>
+  <circle cx="918" cy="137" r="201" fill="url(#halo)"/>
+  <circle cx="918" cy="137" r="61" fill="url(#moon)"/>
+  <g fill="#fff1cb">
+    <use xlink:href="#spark" transform="translate(65 72) scale(.54)"/>
+    <use xlink:href="#spark" transform="translate(339 48) scale(.43)"/>
+    <use xlink:href="#spark" transform="translate(526 159) scale(.56)"/>
+    <use xlink:href="#spark" transform="translate(817 94) scale(.58)"/>
+    <use xlink:href="#spark" transform="translate(1161 29) scale(.4)"/>
+  </g>
+
+  <!-- The Tang graph in thimley/poems, src/data/tang.ts. -->
+  <g fill="#ffe9b5">
+    <!-- Li Bai, Du Fu, Gao Shi, Cen Shen, Wang Changling, Meng Haoran, Wang Wei -->
+    <path d="M667 69 613 99 623 145 566 136 613 99M623 145 708 122 667 69 757 50 708 122M757 50 797 27"
+      fill="none" stroke="#f5d9ba" stroke-opacity=".53"/>
+    <use xlink:href="#spark" transform="translate(667 69) scale(1.34)"/>
+    <use xlink:href="#spark" transform="translate(613 99) scale(.85)"/>
+    <circle cx="623" cy="145" r="2.8"/><circle cx="566" cy="136" r="1.9"/>
+    <circle cx="708" cy="122" r="3"/><circle cx="757" cy="50" r="3.6"/><circle cx="797" cy="27" r="1.8"/>
+    <!-- Han Yu, Meng Jiao, Jia Dao, Liu Zongyuan, Liu Yuxi, Bai Juyi, Yuan Zhen -->
+    <path d="M1133 81 1106 47 1074 81Z M1074 81 1046 56 982 34 946 50 902 26M451 64 508 31"
+      fill="none" stroke="#f5d9ba" stroke-opacity=".43"/>
+    <circle cx="1133" cy="81" r="1.9"/><circle cx="1106" cy="47" r="2.6"/>
+    <use xlink:href="#spark" transform="translate(1074 81) scale(.92)"/>
+    <circle cx="1046" cy="56" r="1.6"/><circle cx="982" cy="34" r="2.3"/>
+    <circle cx="946" cy="50" r="2.5"/><circle cx="902" cy="26" r="1.5"/>
+    <circle cx="451" cy="64" r="2"/><circle cx="508" cy="31" r="1.8"/>
+  </g>
+
+  <!-- River valley -->
+  <path fill="#ffdcba" opacity=".52" d="m733 169 165-4 22 2 85-1-97 4zm182-15 87-3 73 2-101 2zm-307 29 225-3 12 2-134 3z"/>
+  <path fill="#ae7e92" d="M500 230 700 208l50-14 11 1 39-14 25 11 26-4 29 12 23 5 34-8 27-17 18-3 39-16 26 14 56 22v45H500Z"/>
+  <path fill="#786995" d="M487 195 575 174 652 205 702 193 723 198 752 186 776 193 795 192 850 213 896 221 950 207 985 191 998 192 1051 159 1095 174 1200 190V248H487Z"/>
+  <path fill="url(#mist)" d="M0 193 86 206 141 197 211 213 314 215 383 203 425 204 461 195 471 198 522 181 539 186 551 185 601 200 647 199 664 205 691 203 738 215 782 215 824 226 905 236 950 228 994 211 1012 213 1042 201 1063 182 1083 180 1128 145 1140 147 1166 135 1200 128V250H0Z"/>
+  <path fill="#263968" d="M0 152 66 183 87 180 114 201 158 213 194 209 253 228 396 226 468 217 489 221 527 210 553 212 582 207 638 218 662 216 688 224 750 232 799 241H0ZM1200 112l-41 23-18-3-14 14-28 12-17 17-20-1-24 19-57 23-38 5-30 7H1200Z"/>
+  <path fill="url(#lake)" d="M0 238h1200v82H0z"/>
+  <path fill="url(#shadow)" d="M0 238h1200v82H0z"/>
+  <path fill="#16284d" d="M0 186 38 199 61 196 76 205 122 210 148 225 221 230 240 237 332 239 386 234 422 238 476 242 535 239 582 246 615 247 678 256 0 264Zm1200-88-57 33-18-1-18 19-22 7-45 35-31 13-9 9-49 9-41 6h290Z"/>
+  <path fill="#091732" d="M0 213 41 224 62 221 111 239 142 240 190 252 382 260 453 277 562 286 634 301 704 320H0Zm1200-45-34 14-22 4-29 24-21 3-31 19-26 3-32 13-52 7h247Z"/>
+  <path stroke="#e7c6df" opacity=".42" d="M671 246h82m-224 21h180m32-13h49m-139 22h86m-6 24h50m-8-36h90m164 13h95m-168 8h61m-18 17h110m-465-9h36m292-27h48m-221 48h83m-129-31h46"/>
+  <path fill="#ffdfae" d="M863 239h104l-61 2 43 2-70 1 50 2-28 2h53l-32 2 13 2-64 1 59 1-21 3 44 1-71 2 53 2-47 3h-23l42-3-44-3 34-2-12-2-53-1 44-3h-12l22-5-37-1 24-2z"/>
+  <path fill="#ffc49f" d="m881 267 76-1-38 3-7 2h28l-39 2 9-4zm19 11 54-2-70-1-20 1zm-40 6 78-3-21 4zm39 4 68 1-45 2zm-38 10 70-3 12 3zm53 7 62-1-25 3zm-34 8 53-1-21 3z"/>
+  <!-- A lone junk crossing the moonlight -->
+  <g transform="translate(811 226)">
+    <path stroke="#101731" stroke-width="2.8" d="M0-34V46m-19-57v55"/>
+    <path fill="#fc9864" d="M3-31Q22-23 32 29L3 34Z"/>
+    <path fill="#c65749" d="M-16-10Q-8-7-3 30l-13 3zm-6 3v40l-15-2Q-30 4-22-7Z"/>
+    <path stroke="#612538" stroke-width="1.4" fill="none" d="m2-18 13 3M2-6l20 3M2 7l24 1M2 20l28-1M2 33l30-4"/>
+    <path fill="#101731" d="M-48 39Q-19 45 44 36l-12 10-10 3h-57zM-5 38l6-4h15l9 6H-6Z"/>
+    <path fill="#ffde86" d="M2 37h6v4H2zm9 0h4v3h-4z"/>
+    <path fill="#0a193b" opacity=".86" d="M-64 50H53l-75 2 53 2-80 1 61 3-27 3-19-3 8-2-17-2z"/>
+    <path fill="#f39571" opacity=".73" d="M-9 62h36l-22 3 13 2-47 1 26-3zm15 9h27L7 73Zm-15 4h33L1 78z"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="83" y="177" fill="#fff2d6" font-family="Baskerville, Georgia, 'Times New Roman', serif" font-size="127" letter-spacing="-4">Thimley</text>
+</svg>

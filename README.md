@@ -1,85 +1,22 @@
-<img src="./assets/profile-cover.png" alt="CodingMesh. AI applications. Built end to end." width="100%" />
+[![Thimley · 月下孤帆，星座连线取自唐代诗人关系图](./assets/night-passage.svg)](https://github.com/thimley/poems)
 
-**AI application engineer · Full-stack developer**
+你好，我是 **Thimley**，一名全栈工程师。我做 AI 应用和网络工具，闲时喜欢用代码读诗。
 
-把 LLM、Agent 和 RAG 做成可维护、可部署、可迭代的产品。
-从对话界面、检索与工具调用，到 API、自动化和云端部署。
+### 项目
 
-[Website](https://termiubot.cn) &nbsp; / &nbsp; [Email](mailto:codingmesh@gmail.com) &nbsp; / &nbsp; [Writing](#writing)
+**[诗云星图](https://github.com/thimley/poems)** · 谁给李白写过诗？<br>
+点开三维星图里的星星，读唐宋诗人写给彼此的诗。封面上的星座取自[唐代诗人之间的 17 条连线](https://github.com/thimley/poems/blob/main/src/data/tang.ts)。
 
-## Featured Work
+**[RuleMesh](https://github.com/thimley/rulemesh)** · 一套分流规则，四种客户端<br>
+在一处维护规则和例外，生成 Surge、Shadowrocket、Mihomo 和 sing-box 的配置。[选择客户端并导入](https://thimley.github.io/ruleset/#configs)
 
-### [Omni Chat](https://github.com/codingmesh/omni-chat)
+**[Rookway](https://github.com/thimley/rookway-releases)** · macOS 网络工具<br>
+用 PF 防火墙限制 Mac 直连指定的 AI 服务。[桌面版与命令行版发行记录](https://github.com/thimley/rookway-releases/releases)
 
-**多模型，一个对话入口。**
+### 写作
 
-多模型、多模态聊天平台，面向真实产品场景的 LLM 对话体验。
+我在[英文博客](https://blog-mesh-nu.vercel.app/)里写编程智能体的使用心得，也记录[博客本身](https://github.com/thimley/blog-mesh)的开发过程。
 
-`Vue` `FastAPI` `LangChain` `OpenAI`
-
-[Try it](https://omni-chat.termiubot.cn) · [Source](https://github.com/codingmesh/omni-chat)
-
-### [DeepResearch Agent](https://github.com/codingmesh/deepresearch-agent)
-
-**从问题出发，连接检索与推理。**
-
-围绕检索、推理与信息整理构建的深度研究 Agent。
-
-`LangChain` `OpenAI` `RAG` `FastAPI`
-
-[Source](https://github.com/codingmesh/deepresearch-agent)
-
-### Small tools, everyday use
-
-- **[Cert Manager](https://github.com/codingmesh/cert-manager)** · SSL 证书续期、提醒与生命周期管理。 [在线使用](https://cert.termiubot.cn)
-- **[Password Generator](https://github.com/codingmesh/password-generator)** · 轻量的密码生成与强度检查。 [在线使用](https://passwd.termiubot.cn)
-- **[FlipClock](https://github.com/codingmesh/flip-clock)** · 用 Vue 3 与 TypeScript 构建的可定制翻页时钟。
-
-[Microservices Demo](https://github.com/codingmesh/microservices-demo) · Spring Boot、Docker 与 Kubernetes 架构实践。
-
-## Now
-
-- **Agent workflows** · 探索工具调用、记忆设计与评估流程。
-- **Retrieval quality** · 关注知识检索、排序与研究结果的质量反馈。
-- **Developer tools** · 把重复的运维工作变成小而实用的自动化工具。
-
-## Stack
-
-**Java / TypeScript / Python**
-
-Vue、React 与 Next.js 构建界面，Spring Boot 与 FastAPI 提供服务，Docker 与 Kubernetes 承载部署。
-
-<details>
-<summary>Languages, frameworks & infrastructure</summary>
-
-- **Languages:** Java, TypeScript, JavaScript, Python, Go, Rust
-- **Frontend:** Vue, React, Next.js
-- **Backend:** Spring Boot, FastAPI, PostgreSQL, Redis
-- **AI:** LangChain, LlamaIndex, Transformers, PyTorch
-- **Infrastructure:** Docker, Kubernetes, GitHub Actions
-
-</details>
-
-## Writing
-
-记录云原生开发、TypeScript、容器化与 AI 工程实践。
-
-<!-- BLOG-POST-LIST:START -->
-- [云原生应用开发最佳实践](https://termiubot.cn/blog/cloud-native-best-practices)
-- [TypeScript 高级特性详解](https://termiubot.cn/blog/typescript-advanced)
-- [Docker 容器化实战指南](https://termiubot.cn/blog/docker-in-action)
-<!-- BLOG-POST-LIST:END -->
-
-## Connect
-
-[X / Twitter](https://twitter.com/codingmesh) · [LinkedIn](https://linkedin.com/in/codingmesh) · [Telegram](https://t.me/codingmesh)
-
-<details>
-<summary>GitHub Activity</summary>
-
-<a id="github-activity"></a>
-<p>
-  <img src="./github-metrics.svg" alt="CodingMesh GitHub activity and language metrics" width="520" />
-</p>
-
-</details>
+- [代码审查要看什么，何时能结束？](https://blog-mesh-nu.vercel.app/writing/code-review-evidence/)
+- [如何及时发现自动化任务的故障？](https://blog-mesh-nu.vercel.app/writing/agent-automations/)
+- [这个博客在发布前会检查什么？](https://blog-mesh-nu.vercel.app/writing/small-feedback-loops/)
