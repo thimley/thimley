@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 116" width="280" height="116">
+<title>71 domain, 29 non-IP and 22 IP rule sets</title>
+<style>
+.compact {display:none}
+@media (max-width:200px) { .compact {display:inline} .full {display:none} }
+</style>
+<rect width="280" height="116" rx="10" fill="#13171e"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#e0e8f0">
+<g class="full">
+<text x="16" y="32">Domain</text>
+<path d="M76 28h144" stroke="#303843" stroke-width="14" stroke-dasharray="3 2"/>
+<path d="M76 28h144.0" stroke="#ff9056" stroke-width="14" stroke-dasharray="3 2"/>
+<text x="263" y="32" text-anchor="end" fill="#ff9056">71</text>
+<text x="16" y="62">Non-IP</text>
+<path d="M76 58h144" stroke="#303843" stroke-width="14" stroke-dasharray="3 2"/>
+<path d="M76 58h58.8" stroke="#59dbbd" stroke-width="14" stroke-dasharray="3 2"/>
+<text x="263" y="62" text-anchor="end" fill="#59dbbd">29</text>
+<text x="16" y="92">IP</text>
+<path d="M76 88h144" stroke="#303843" stroke-width="14" stroke-dasharray="3 2"/>
+<path d="M76 88h44.6" stroke="#92bcff" stroke-width="14" stroke-dasharray="3 2"/>
+<text x="263" y="92" text-anchor="end" fill="#92bcff">22</text>
+</g>
+<g class="compact">
+<text x="140" y="59" font-size="39" font-weight="600" text-anchor="middle">122 sets</text>
+<path d="M24.0 83h132.0" stroke="#ff9056" stroke-width="11"/>
+<path d="M159.0 83h52.1" stroke="#59dbbd" stroke-width="11"/>
+<path d="M214.2 83h38.8" stroke="#92bcff" stroke-width="11"/>
+</g>
+</g>
+</svg>
