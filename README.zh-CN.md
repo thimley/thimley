@@ -7,7 +7,7 @@
 
 <!-- rules:start -->
 
-<a href="https://thimley.github.io/ruleset/#rules"><img align="right" width="31%" src="./assets/rules.svg" alt="域名 71 组，非 IP 29 组，IP 22 组"></a>
+<a href="https://thimley.github.io/ruleset/#rules"><img align="right" width="31%" src="./assets/rules.svg" alt="域名 76 组，非 IP 35 组，IP 23 组"></a>
 
 <!-- rules:end -->
 
@@ -15,7 +15,7 @@
 
 <!-- catalog:start -->
 
-我用 TypeScript 维护 **122 组分流规则**，为 Surge、Shadowrocket、Mihomo 和 sing-box 生成配置。
+我用 TypeScript 维护 **134 组分流规则**，为 Surge、Shadowrocket、Mihomo 和 sing-box 生成配置。
 
 <!-- catalog:end -->
 
@@ -26,7 +26,7 @@
 
 <!-- clients:start -->
 
-**122 组规则** · 域名 71 组，非 IP 29 组，IP 22 组
+**134 组规则** · 域名 76 组，非 IP 35 组，IP 23 组
 
 - **Surge** · [标准](https://thimley.github.io/ruleset/Config/surge/standard.conf) · [广告拦截](https://thimley.github.io/ruleset/Config/surge/advertising.conf)
 - **Shadowrocket** · [标准](https://thimley.github.io/ruleset/Config/Shadowrocket/standard.conf) · [广告拦截](https://thimley.github.io/ruleset/Config/Shadowrocket/advertising.conf)

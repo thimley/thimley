@@ -7,7 +7,7 @@ I build tools that control where Mac apps connect. I also write about coding age
 
 <!-- rules:start -->
 
-<a href="https://thimley.github.io/ruleset/#rules"><img align="right" width="31%" src="./assets/rules.svg" alt="71 domain, 29 non-IP and 22 IP rule sets"></a>
+<a href="https://thimley.github.io/ruleset/#rules"><img align="right" width="31%" src="./assets/rules.svg" alt="76 domain, 35 non-IP and 23 IP rule sets"></a>
 
 <!-- rules:end -->
 
@@ -15,7 +15,7 @@ I build tools that control where Mac apps connect. I also write about coding age
 
 <!-- catalog:start -->
 
-I use TypeScript to publish **122 routing rule sets** for Surge, Shadowrocket, Mihomo and sing-box.
+I use TypeScript to publish **134 routing rule sets** for Surge, Shadowrocket, Mihomo and sing-box.
 
 <!-- catalog:end -->
 
@@ -26,7 +26,7 @@ I use TypeScript to publish **122 routing rule sets** for Surge, Shadowrocket, M
 
 <!-- clients:start -->
 
-**122 rule sets** · 71 domain, 29 non-IP and 22 IP
+**134 rule sets** · 76 domain, 35 non-IP and 23 IP
 
 - **Surge** · [Standard](https://thimley.github.io/ruleset/Config/surge/standard.conf) · [Ad block](https://thimley.github.io/ruleset/Config/surge/advertising.conf)
 - **Shadowrocket** · [Standard](https://thimley.github.io/ruleset/Config/Shadowrocket/standard.conf) · [Ad block](https://thimley.github.io/ruleset/Config/Shadowrocket/advertising.conf)
